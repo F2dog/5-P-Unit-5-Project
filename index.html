@@ -20,7 +20,31 @@ Select TWO Additional Features to Add
   <title>Unit 5 Project</title>
   <meta charset="utf-8">
   <style>
-    h2.dotted {border-style:dotted;
+    body {animation: customAni 5s ease 0s infinite normal none;}
+    @keyframes customAni {0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0.3; }}
+    @keyframes myAnimation {
+  40% {
+    transform: rotate(360deg);
+  }
+  43% {
+    transform: rotate(360deg);
+  }
+}
+
+.animated-element:hover {
+  animation-name: myAnimation;
+  animation-duration: 1s;
+  animation-timing-function: ease;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-fill-mode: none;
+  animation-play-state: running;
+}
+
+
+    h1.dotted {border-style:dotted;
       margin:500px;
       padding:500px}
 .ggg {border: 50px outset red;
@@ -34,5 +58,6 @@ text-align:end}
   <h1 class="dotted">goog<span style="color:blue">gegggtriiigg</span>oogoogoogoog<br>oogo<br>googoo<br>googoogoogogoogo<br>gogogogoooggi</h1>
 </div>
 <div></div>
+<img class=animated-element src="https://assets.bucketlistly.blog/sites/5adf778b6eabcc00190b75b1/assets/6075182186d092000b192cee/best-free-travel-images-image-2.jpg" width="500">
 </body>
 </html>
